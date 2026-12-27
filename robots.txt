@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alihasnain-pro-services.netlify.app/sitemap.xml
